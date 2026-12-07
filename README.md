@@ -15,7 +15,7 @@ A Portal-inspired collaborative puzzle game in Unity.
 
 ## Working rules
 
-- Everyone uses the same Unity version: **(fill in, e.g. 6000.0.x LTS)**.
+- Everyone uses the same Unity version: **Unity 6.3 LTS (6000.3.19f1)**.
 - Always commit each asset **with its `.meta` file**. Unity uses `.meta` files to link scripts, materials and prefabs.
 - Pull before you start, commit small, push often. Don't upload files through the GitHub website.
 - Never commit `Library/`, `Temp/` or `Logs/` (the `.gitignore` handles this).
