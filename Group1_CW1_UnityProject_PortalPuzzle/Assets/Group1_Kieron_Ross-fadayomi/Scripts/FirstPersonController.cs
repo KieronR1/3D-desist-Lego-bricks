@@ -35,7 +35,6 @@ public class FirstPersonController : MonoBehaviour
 
     void Update()
     {
-        Debug.Log(controller.isGrounded);
 
         Keyboard keyboard = Keyboard.current;
         Mouse mouse = Mouse.current;
@@ -78,7 +77,7 @@ public class FirstPersonController : MonoBehaviour
                 transform.Rotate(Vector3.up, look.x);
 
                 cameraPitch =
-                    Mathf.Clamp(cameraPitch + look.y, -85f, 85f);
+                    Mathf.Clamp(cameraPitch - look.y, -85f, 85f);
 
                 playerCamera.localRotation =
                     Quaternion.Euler(cameraPitch, 0f, 0f);
